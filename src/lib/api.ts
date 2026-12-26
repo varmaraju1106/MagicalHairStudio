@@ -1,7 +1,7 @@
 export const API_BASE_URL =
   //process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
   //https://magicalhairstudio.in/api/
-  process.env.NEXT_PUBLIC_API_URL || "https://magicalhairstudio.in/api";
+  process.env.NEXT_PUBLIC_API_URL || "https://api.magicalhairstudio.in/api";
 export interface AuthUser {
   id: number;
   email: string;
